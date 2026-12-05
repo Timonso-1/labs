@@ -13,6 +13,9 @@ concurrency:
 jobs:
   ci:
     uses: Timonso-1/workflows/.github/workflows/node.yml@main
+    with:
+      build-env: |
+        GITHUB_USERNAME=Timonso-1
 
   automerge:
     needs: [ci]
