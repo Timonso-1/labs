@@ -14,6 +14,7 @@ jobs:
   ci:
     uses: Timonso-1/workflows/.github/workflows/node.yml@main
     with:
+      github-token: true
       build-env: |
         GITHUB_USERNAME=Timonso-1
 
